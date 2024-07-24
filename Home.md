@@ -21,7 +21,7 @@ Follow these steps to set up the project locally.
 
 ### Installation
 
-[Follow the instructions needed for your OS](https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html#getting-started-install-instructions)
+Follow the instructions needed for your [OS](https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html#getting-started-install-instructions)
 
 
 <!--
@@ -48,12 +48,12 @@ We welcome contributions to the **SysOps prep**! Here are some guidelines to hel
 
 2. **Clone your fork**:
     ```bash
-    git clone https://github.com/your-username/project-name.git
+    git clone https://github.com/vmunozvaleria/sysops-prep.git
     ```
 
 3. **Create a new branch**:
     ```bash
-    git checkout -b feature/your-feature-name
+    git checkout -b feature/sysops-prep
     ```
 
 4. **Make your changes**:
@@ -61,7 +61,7 @@ We welcome contributions to the **SysOps prep**! Here are some guidelines to hel
 
 5. **Commit your changes**:
     ```bash
-    git commit -m "Add your commit message here"
+    git commit -m "add: your commit message here"
     ```
 
 6. **Push to your fork**:
@@ -73,7 +73,7 @@ We welcome contributions to the **SysOps prep**! Here are some guidelines to hel
     Go to the original repository and open a Pull Request with a description of your changes.
 
 ### Code of Conduct
-Please read and follow our [Code of Conduct](link-to-code-of-conduct) to maintain a welcoming community.
+Please read and follow our [Code of Conduct](https://github.com/vmunozvaleria/sysops-prep?tab=coc-ov-file#readme) to maintain a welcoming community.
 
 ## FAQs
 ### Q1: How do I [frequently asked question 1]?
